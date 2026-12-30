@@ -1,4 +1,4 @@
-# Start Menu
+# Cpp Term Menu
 
 A C++ terminal app that combines a simple employee-management menu with Linux terminal input handling. The project was built to learn how arrow keys, escape sequences, and terminal control work in a Unix-like environment.
 
